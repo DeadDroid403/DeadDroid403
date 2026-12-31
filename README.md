@@ -12,6 +12,6 @@ I've been at this web security thing for more than three years and I still get s
 
 I don't have a wall of projects to show you. My skills are all I've got, and GitHub won't let me pin those. **So test me.** Send me a weird bug, a CTF invite, or something you built and want broken.
 
-Or just come hang out. I've got a Discord server where you can ask questions, share what you're stuck on, or find people to play the next CTF with. Total beginner? Even better, we all started there. **Join the Discord, I'll see you inside → [https://discord.gg/7SgKwQrUNu](https://discord.gg/7SgKwQrUNu)**
+Or just come hang out. I've got a Discord server where you can ask questions, share what you're stuck on, or find people to play the next CTF with. **Join the Discord, I'll see you inside → [https://discord.gg/7SgKwQrUNu](https://discord.gg/7SgKwQrUNu)**
 
 > **P.S.** If you found all 14 tools before the magnifying glass did, we should probably be on the same team.
