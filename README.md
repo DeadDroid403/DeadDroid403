@@ -1,31 +1,35 @@
-<img src="./hero.svg" width="100%" alt="Dead Droid: a hooded android skull made of ASCII characters. VAPT, red team, cloud security." />
+<img src="./page.svg" width="100%" alt="Break it before they do. Web apps, networks, cloud. Recon, exploit, report, repeat.">
 
-I break into web apps, networks and cloud setups with permission, then help close the holes. Second-year BCA Computer Science and Engineering student (CGPA 7.6), working in vulnerability assessment, penetration testing, cryptography and security automation.
+<p align="center"><a href="https://tryhackme.com/p/DeadDroid403"><img src="./link-tryhackme.svg" width="33%" alt="TryHackMe"></a><a href="https://app.hackthebox.com/users/2012549"><img src="./link-hackthebox.svg" width="33%" alt="Hack The Box"></a><a href="https://hackerone.com/deaddroid?type=user"><img src="./link-hackerone.svg" width="33%" alt="HackerOne"></a><br><a href="https://bugcrowd.com/h/DeadDroid"><img src="./link-bugcrowd.svg" width="33%" alt="Bugcrowd"></a><a href="https://ctftime.org/team/392990"><img src="./link-ctftime.svg" width="33%" alt="CTFtime"></a><a href="https://x.com/deaddroid403"><img src="./link-x.svg" width="33%" alt="X"></a></p>
 
-[GitHub](https://github.com/DeadDroid403) · [TryHackMe](https://tryhackme.com/p/DeadDroid403) · [Hack The Box](https://app.hackthebox.com/users/2012549) · [HackerOne](https://hackerone.com/deaddroid?type=user) · [Bugcrowd](https://bugcrowd.com/h/DeadDroid) · [CTFtime](https://ctftime.org/team/392990) · [TraceBash](http://tracebash.free.nf) · [X](https://x.com/deaddroid403)
+I test web apps, networks and cloud setups for security holes, then write up how to fix them.
 
-<img src="./pulse.svg" width="100%" alt="" />
+<details>
+<summary><b>Skills and tools</b></summary>
+<br>
 
-### Captured
-
-| Result | Event |
+| Area | What I use |
 | :-- | :-- |
-| **1st place** | Shaastra CTF 2025, IIT Madras. Led Team TraceBash |
-| **Finalist, top 65 of 6,600+** | Indian Army Terrier Cyber Quest 2025, on-site finals |
-| **Finalist, top 40** | Pentathon 2025, GGSIPU Delhi, offline individual category |
-| **Top 20 in India** | CTFtime, Team TraceBash |
-| **Top 3% worldwide** | TryHackMe |
-| **All labs completed** | PortSwigger Web Security Academy |
+| **Testing** | Vulnerability assessment, penetration testing, Nessus, Acunetix |
+| **Defence** | Incident response, threat intelligence, network security |
+| **Cloud** | AWS IAM, Terraform, Docker |
+| **Code** | Python, JavaScript, C, C++, PHP, Bash, PowerShell |
+| **Data** | MySQL, SQLite |
 
-### Loadout
+</details>
 
-```text
-attack    web app pentesting, VAPT, Nessus, Acunetix
-defend    incident response, threat intelligence, network security
-cloud     AWS IAM, Terraform, Docker
-code      Python, JavaScript, C, C++, PHP, Bash, PowerShell
-data      MySQL, SQLite
-```
+<details>
+<summary><b>CTF and lab results</b></summary>
+<br>
+
+- **1st place**, Shaastra CTF 2025, IIT Madras, leading Team TraceBash
+- **Finalist, top 65 of 6,600+**, Indian Army Terrier Cyber Quest 2025
+- **Finalist, top 40**, Pentathon 2025, offline individual category
+- **Top 20 in India**, CTFtime, Team TraceBash
+- **Top 3% worldwide**, TryHackMe
+- **All labs completed**, PortSwigger Web Security Academy
+
+</details>
 
 <details>
 <summary><b>Certifications and training</b></summary>
